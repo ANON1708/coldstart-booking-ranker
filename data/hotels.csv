@@ -1,0 +1,221 @@
+hotel_id,hotel_name,city,price_per_night,review_score,distance_from_center_km,property_type,amenities,free_cancellation,breakfast_included,popularity_score,family_friendly_score,business_friendly_score,couple_friendly_score,luxury_score,budget_score,cancellation_risk_score,availability_score,margin_score
+H001,Avenue Amsterdam Place,Amsterdam,240,9.0,1.6,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, pool, spa, wifi, workspace",True,False,0.74,0.93,0.61,1.0,0.84,0.25,0.17,0.56,0.5
+H002,Urban Amsterdam Inn,Amsterdam,115,9.1,3.2,guesthouse,"breakfast, gym, parking, pet_friendly, pool, wifi",True,True,1.0,0.71,0.41,0.54,0.26,0.73,0.25,0.68,0.65
+H003,Central Amsterdam Stay,Amsterdam,240,8.4,4.2,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, spa, wifi",True,True,1.0,0.51,0.77,0.57,0.77,0.25,0.11,0.58,0.72
+H004,Avenue Amsterdam House,Amsterdam,150,8.3,5.9,aparthotel,"airport_shuttle, breakfast, kitchen, pool, spa, wifi",True,True,0.77,0.99,0.44,0.74,0.44,0.6,0.09,0.52,0.5
+H005,Vista Amsterdam Collection,Amsterdam,210,7.6,4.9,boutique hotel,"airport_shuttle, breakfast, gym, parking, spa, wifi",True,True,0.49,0.35,0.66,0.71,0.57,0.37,0.15,0.86,0.52
+H006,Vista Amsterdam Retreat,Amsterdam,200,7.8,1.7,boutique hotel,"breakfast, gym, pool, spa, wifi, workspace",True,True,0.79,0.62,0.85,0.91,0.55,0.4,0.4,0.54,0.4
+H007,Market Amsterdam Lodge,Amsterdam,165,9.0,4.1,apartment,"breakfast, kitchen, parking, spa, wifi, workspace",True,True,0.8,0.39,0.52,0.74,0.57,0.54,0.29,0.94,1.0
+H008,Urban Amsterdam Stay,Amsterdam,125,7.6,1.7,guesthouse,"airport_shuttle, breakfast, gym, pet_friendly, pool, spa, wifi, workspace",True,True,0.68,0.72,1.0,0.73,0.26,0.69,0.32,0.51,0.34
+H009,Harbor Amsterdam Retreat,Amsterdam,130,8.3,2.1,hotel,"breakfast, gym, kitchen, pet_friendly, pool, spa, wifi",True,True,0.88,0.77,0.33,0.47,0.36,0.67,0.19,0.85,0.59
+H010,Market Amsterdam Retreat,Amsterdam,255,9.7,4.3,resort,"airport_shuttle, pet_friendly, pool, spa, wifi",True,False,0.86,0.65,0.79,0.48,0.98,0.19,0.05,0.69,0.57
+H011,Avenue Amsterdam Residence,Amsterdam,205,7.9,3.2,aparthotel,"breakfast, kitchen, pool, wifi",True,True,0.62,0.79,0.68,0.45,0.43,0.38,0.19,0.52,0.51
+H012,Vista Amsterdam Suites,Amsterdam,140,7.9,5.1,apartment,"airport_shuttle, kitchen, parking, spa, wifi, workspace",True,False,0.74,0.73,1.0,1.0,0.35,0.63,0.06,0.54,0.3
+H013,Vista Amsterdam Residence,Amsterdam,205,9.3,4.4,boutique hotel,"breakfast, parking, pet_friendly, pool, spa, wifi",True,True,0.84,0.38,0.21,1.0,0.75,0.38,0.0,0.38,0.94
+H014,Urban Amsterdam House,Amsterdam,165,7.8,1.4,hotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, pool, wifi",True,True,0.74,0.81,0.63,0.61,0.28,0.54,0.25,0.77,0.58
+H015,Maison Amsterdam Inn,Amsterdam,125,9.7,3.7,apartment,"kitchen, parking, pet_friendly, wifi, workspace",True,False,0.96,0.53,0.5,0.9,0.36,0.69,0.2,0.64,0.25
+H016,Garden Amsterdam Residence,Amsterdam,215,9.5,4.8,boutique hotel,"airport_shuttle, breakfast, kitchen, spa, wifi, workspace",True,True,0.45,0.63,0.76,0.92,0.81,0.35,0.15,0.32,0.68
+H017,Vista Amsterdam Suites,Amsterdam,145,9.8,1.0,hotel,"airport_shuttle, breakfast, gym, wifi",False,False,1.0,0.64,0.93,0.8,0.45,0.62,0.5,0.5,0.59
+H018,Urban Amsterdam Inn,Amsterdam,175,7.5,6.6,hotel,"airport_shuttle, breakfast, gym, wifi, workspace",False,True,0.66,0.32,0.7,0.92,0.28,0.5,0.5,0.48,0.37
+H019,Canal Amsterdam Rooms,Amsterdam,165,9.0,1.4,hotel,"breakfast, gym, kitchen, wifi",True,False,1.0,0.27,0.46,0.82,0.42,0.54,0.0,0.82,0.64
+H020,Garden Amsterdam Place,Amsterdam,170,8.6,2.3,apartment,"airport_shuttle, kitchen, pet_friendly, spa, wifi, workspace",True,False,0.89,0.88,0.51,0.68,0.54,0.52,0.38,0.43,0.44
+H021,Harbor Amsterdam Collection,Amsterdam,285,8.6,6.1,boutique hotel,"breakfast, gym, kitchen, spa, wifi",True,True,0.98,0.36,0.33,0.57,0.95,0.08,0.05,0.63,0.73
+H022,Harbor Amsterdam Stay,Amsterdam,225,9.2,3.7,boutique hotel,"airport_shuttle, breakfast, kitchen, spa, wifi, workspace",True,False,0.79,0.78,0.67,0.86,0.81,0.31,0.29,0.22,0.38
+H023,Maison Amsterdam Rooms,Amsterdam,175,8.3,0.5,hotel,"airport_shuttle, breakfast, gym, spa, wifi",False,True,1.0,0.57,0.41,0.62,0.53,0.5,0.17,0.39,0.52
+H024,Central Amsterdam Stay,Amsterdam,75,8.0,9.8,hostel,"airport_shuttle, kitchen, parking, pool, spa, wifi",True,False,0.49,0.73,0.59,0.57,0.13,1.0,0.25,0.69,0.77
+H025,Canal Amsterdam House,Amsterdam,145,9.8,1.1,hotel,"airport_shuttle, breakfast, gym, wifi",True,True,0.96,0.58,0.8,0.56,0.45,0.62,0.21,0.55,0.63
+H026,Avenue Amsterdam Retreat,Amsterdam,115,8.5,1.0,apartment,"gym, kitchen, parking, pool, wifi, workspace",True,False,0.8,0.9,0.92,0.66,0.18,0.73,0.32,0.37,0.54
+H027,Market Amsterdam Rooms,Amsterdam,145,9.0,4.1,apartment,"kitchen, parking, pet_friendly, spa, wifi, workspace",False,False,1.0,0.75,0.66,0.76,0.5,0.62,0.34,0.72,0.25
+H028,Urban Amsterdam Lodge,Amsterdam,195,9.1,0.7,hotel,"breakfast, gym, parking, pool, wifi, workspace",False,False,0.81,0.82,0.49,0.67,0.54,0.42,0.41,0.56,0.73
+H029,Maison Amsterdam Retreat,Amsterdam,190,8.3,5.5,aparthotel,"airport_shuttle, breakfast, kitchen, spa, wifi, workspace",True,True,0.99,0.71,0.77,0.94,0.58,0.44,0.11,0.38,0.51
+H030,Avenue Amsterdam House,Amsterdam,140,8.7,1.0,hotel,"breakfast, gym, kitchen, parking, pet_friendly, spa, wifi",True,True,0.89,0.48,0.72,0.84,0.45,0.63,0.22,0.67,0.63
+H031,Maison Amsterdam Collection,Amsterdam,220,8.7,3.4,resort,"airport_shuttle, parking, pet_friendly, pool, spa, wifi, workspace",False,False,0.7,0.91,0.87,0.66,0.73,0.33,0.31,0.69,0.64
+H032,Urban Amsterdam Inn,Amsterdam,135,7.1,3.4,aparthotel,"breakfast, gym, kitchen, pet_friendly, wifi, workspace",False,False,0.51,0.62,0.59,0.82,0.09,0.65,0.7,0.41,0.38
+H033,Maison Amsterdam Suites,Amsterdam,50,7.5,4.2,hostel,"kitchen, parking, pool, spa, wifi",True,False,0.79,0.74,0.75,0.56,0.0,1.0,0.09,0.68,0.66
+H034,Canal Amsterdam Lodge,Amsterdam,125,9.7,0.9,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pet_friendly, spa, wifi, workspace",True,True,0.87,0.69,0.85,0.61,0.51,0.69,0.24,0.47,0.51
+H035,Maison Amsterdam Collection,Amsterdam,90,9.1,1.6,hostel,"airport_shuttle, gym, kitchen, pet_friendly, pool, wifi, workspace",True,False,0.97,0.56,0.94,1.0,0.17,0.95,0.19,0.49,0.51
+H036,Canal Amsterdam House,Amsterdam,150,9.6,0.8,aparthotel,"breakfast, gym, kitchen, pool, spa, wifi, workspace",True,True,0.88,0.52,0.8,0.56,0.59,0.6,0.12,0.55,0.28
+H037,Harbor Amsterdam Retreat,Amsterdam,75,8.8,4.9,apartment,"breakfast, kitchen, wifi, workspace",True,True,1.0,0.76,0.8,0.64,0.08,0.88,0.27,0.66,0.75
+H038,Garden Amsterdam Retreat,Amsterdam,80,9.3,2.6,hostel,"gym, kitchen, pool, wifi, workspace",True,False,0.52,0.69,0.64,0.28,0.16,0.99,0.06,0.46,0.5
+H039,Urban Amsterdam Inn,Amsterdam,140,8.7,3.0,apartment,"kitchen, parking, pet_friendly, spa, wifi, workspace",True,False,0.94,0.47,0.72,0.65,0.45,0.63,0.0,0.28,0.7
+H040,Maison Amsterdam Residence,Amsterdam,255,9.0,1.6,boutique hotel,"breakfast, gym, pet_friendly, pool, spa, wifi, workspace",True,True,0.88,0.84,0.76,0.96,0.9,0.19,0.19,0.71,0.77
+H041,Garden Amsterdam House,Amsterdam,190,9.1,0.5,hotel,"airport_shuttle, breakfast, gym, parking, wifi, workspace",False,True,0.84,0.37,0.8,0.67,0.52,0.44,0.25,0.94,0.9
+H042,Vista Amsterdam Retreat,Amsterdam,160,9.1,1.8,apartment,"kitchen, parking, pet_friendly, pool, wifi, workspace",True,False,0.93,0.5,0.74,0.61,0.42,0.56,0.0,0.86,0.88
+H043,Crown Amsterdam Stay,Amsterdam,145,9.2,4.2,apartment,"breakfast, kitchen, parking, pet_friendly, spa, wifi, workspace",True,False,0.85,0.73,0.73,0.64,0.53,0.62,0.02,0.55,0.45
+H044,Harbor Amsterdam Retreat,Amsterdam,110,8.0,5.0,aparthotel,"airport_shuttle, breakfast, kitchen, wifi",False,True,0.56,0.75,0.58,0.9,0.11,0.75,0.57,0.59,0.31
+H045,Central Paris Lodge,Paris,140,8.8,4.1,apartment,"airport_shuttle, gym, kitchen, pet_friendly, spa, wifi, workspace",True,False,0.86,0.45,0.7,0.94,0.46,0.63,0.01,0.19,0.24
+H046,Canal Paris Retreat,Paris,335,8.4,3.6,resort,"airport_shuttle, breakfast, gym, parking, pool, spa, wifi, workspace",True,False,1.0,0.74,1.0,0.67,1.0,0.0,0.18,0.62,1.0
+H047,Harbor Paris Collection,Paris,165,8.9,2.1,aparthotel,"airport_shuttle, breakfast, kitchen, parking, wifi",True,True,0.92,0.29,0.63,0.53,0.41,0.54,0.0,0.55,0.58
+H048,Market Paris Residence,Paris,160,7.3,6.0,hotel,"breakfast, gym, parking, pool, wifi",False,True,0.35,0.73,0.54,0.64,0.2,0.56,0.43,0.69,0.71
+H049,Harbor Paris Lodge,Paris,140,8.5,1.4,guesthouse,"airport_shuttle, breakfast, kitchen, pet_friendly, pool, wifi, workspace",True,True,0.84,0.8,0.93,0.59,0.27,0.63,0.05,0.66,0.28
+H050,Maison Paris Suites,Paris,200,8.9,3.8,apartment,"airport_shuttle, gym, kitchen, pet_friendly, pool, wifi, workspace",True,False,0.92,0.74,1.0,0.89,0.54,0.4,0.37,0.66,0.83
+H051,Avenue Paris House,Paris,175,9.0,2.8,hotel,"airport_shuttle, breakfast, gym, parking, pet_friendly, pool, spa, wifi",True,True,1.0,1.0,0.64,0.8,0.61,0.5,0.0,0.53,0.76
+H052,Vista Paris Rooms,Paris,185,6.5,4.1,hotel,"airport_shuttle, breakfast, gym, parking, wifi",False,False,0.36,0.64,0.68,0.47,0.2,0.46,0.33,0.89,0.46
+H053,Market Paris Collection,Paris,100,8.5,3.6,hostel,"airport_shuttle, breakfast, kitchen, wifi",True,False,0.68,0.86,0.51,0.63,0.13,0.91,0.17,0.64,0.65
+H054,Maison Paris Place,Paris,145,9.0,1.6,apartment,"airport_shuttle, gym, kitchen, parking, wifi, workspace",True,False,0.97,0.4,0.87,0.66,0.35,0.62,0.09,0.71,0.83
+H055,Vista Paris Retreat,Paris,165,8.0,7.9,apartment,"breakfast, kitchen, wifi, workspace",True,True,0.62,0.81,0.72,0.69,0.3,0.54,0.28,0.54,0.69
+H056,Central Paris Suites,Paris,155,8.9,1.3,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pet_friendly, wifi, workspace",True,True,0.94,0.8,0.38,0.65,0.38,0.58,0.0,0.57,0.56
+H057,Central Paris Lodge,Paris,140,8.1,7.4,apartment,"kitchen, parking, wifi, workspace",True,False,0.83,0.82,0.53,0.81,0.23,0.63,0.27,0.59,0.41
+H058,Market Paris Place,Paris,140,9.0,2.4,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pet_friendly, spa, wifi",True,True,0.88,0.77,0.55,0.96,0.48,0.63,0.11,0.77,0.46
+H059,Central Paris Collection,Paris,215,8.9,1.6,hotel,"breakfast, gym, pet_friendly, spa, wifi, workspace",False,True,1.0,1.0,0.68,0.97,0.74,0.35,0.41,0.52,0.69
+H060,Urban Paris Retreat,Paris,125,8.7,3.8,hotel,"breakfast, gym, kitchen, parking, wifi, workspace",True,True,0.71,0.93,1.0,0.77,0.24,0.69,0.32,0.82,0.75
+H061,Urban Paris Inn,Paris,125,7.8,5.3,apartment,"airport_shuttle, breakfast, kitchen, pet_friendly, spa, wifi, workspace",False,False,0.68,0.7,0.74,0.87,0.29,0.69,0.36,0.66,0.38
+H062,Vista Paris Retreat,Paris,165,8.1,3.6,hotel,"breakfast, gym, spa, wifi, workspace",True,False,0.73,0.41,1.0,0.66,0.47,0.54,0.36,0.6,0.58
+H063,Canal Paris Rooms,Paris,105,8.4,3.6,aparthotel,"breakfast, gym, kitchen, wifi, workspace",True,True,0.96,0.89,0.84,0.86,0.14,0.77,0.2,0.45,0.66
+H064,Vista Paris Residence,Paris,85,9.8,3.6,apartment,"airport_shuttle, breakfast, kitchen, parking, pool, spa, wifi, workspace",True,False,0.84,0.79,0.49,0.34,0.38,0.85,0.16,0.39,0.55
+H065,Crown Paris Collection,Paris,260,9.1,2.0,boutique hotel,"breakfast, gym, kitchen, pool, spa, wifi, workspace",False,True,0.85,1.0,1.0,0.86,0.92,0.17,0.5,0.92,0.98
+H066,Maison Paris Rooms,Paris,140,8.3,1.8,hotel,"breakfast, gym, kitchen, wifi",False,True,0.67,1.0,0.64,0.87,0.25,0.63,0.34,0.57,0.42
+H067,Harbor Paris Retreat,Paris,100,8.2,1.2,hotel,"breakfast, gym, pet_friendly, spa, wifi",True,False,0.9,0.7,0.46,0.82,0.25,0.79,0.25,0.47,0.35
+H068,Central Paris Place,Paris,155,9.7,3.8,aparthotel,"breakfast, kitchen, pet_friendly, pool, wifi",False,True,0.81,1.0,0.51,0.61,0.47,0.58,0.14,0.55,0.3
+H069,Vista Paris Lodge,Paris,165,8.1,8.8,apartment,"airport_shuttle, gym, kitchen, pet_friendly, pool, wifi, workspace",True,False,0.84,0.88,0.96,0.54,0.32,0.54,0.17,0.55,0.41
+H070,Market Paris House,Paris,170,8.8,5.4,guesthouse,"breakfast, gym, kitchen, pet_friendly, wifi, workspace",True,True,0.76,0.92,0.37,0.3,0.42,0.52,0.29,0.6,0.62
+H071,Garden Paris Lodge,Paris,180,9.2,3.5,apartment,"breakfast, kitchen, pool, wifi, workspace",True,True,0.61,0.73,0.49,0.51,0.5,0.48,0.2,0.23,0.69
+H072,Urban Paris Rooms,Paris,130,9.8,3.0,apartment,"breakfast, gym, kitchen, pet_friendly, pool, wifi, workspace",True,True,0.88,0.94,0.5,0.91,0.39,0.67,0.06,0.47,0.56
+H073,Vista Paris Retreat,Paris,80,9.8,4.2,hostel,"airport_shuttle, breakfast, kitchen, parking, pet_friendly, pool, wifi",True,False,0.97,0.99,1.0,0.64,0.22,0.99,0.05,0.63,0.63
+H074,Urban Paris Retreat,Paris,190,7.9,1.6,aparthotel,"breakfast, gym, kitchen, parking, wifi",True,False,0.84,1.0,0.67,0.64,0.38,0.44,0.1,0.5,0.52
+H075,Avenue Paris Stay,Paris,180,8.8,6.4,apartment,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, pool, wifi, workspace",False,False,0.52,0.86,0.87,0.75,0.45,0.48,0.44,0.67,0.84
+H076,Crown Paris Suites,Paris,80,8.2,3.2,hostel,"kitchen, pet_friendly, wifi, workspace",True,False,1.0,0.57,0.81,0.35,0.02,0.99,0.42,0.66,0.49
+H077,Vista Paris Place,Paris,125,8.7,1.1,guesthouse,"breakfast, pet_friendly, spa, wifi",False,True,0.94,0.47,0.95,0.43,0.39,0.69,0.56,0.81,0.41
+H078,Harbor Paris Residence,Paris,170,9.0,6.7,hotel,"breakfast, gym, kitchen, parking, pet_friendly, wifi",True,True,0.94,0.81,0.73,0.6,0.44,0.52,0.03,0.4,0.28
+H079,Avenue Paris Collection,Paris,85,9.6,3.4,aparthotel,"breakfast, gym, kitchen, parking, pet_friendly, wifi",True,True,0.87,0.74,1.0,0.96,0.21,0.85,0.13,0.46,0.49
+H080,Harbor Paris Lodge,Paris,315,8.9,3.3,boutique hotel,"airport_shuttle, breakfast, gym, pet_friendly, spa, wifi, workspace",False,True,1.0,0.56,0.54,0.64,1.0,0.0,0.18,0.23,0.66
+H081,Vista Paris House,Paris,165,8.7,3.5,hotel,"breakfast, gym, parking, pet_friendly, spa, wifi",True,True,0.87,0.71,0.42,0.84,0.54,0.54,0.0,0.63,0.62
+H082,Avenue Paris Rooms,Paris,135,7.9,3.5,hotel,"breakfast, gym, parking, wifi",False,False,0.66,0.43,0.85,0.75,0.18,0.65,0.38,0.69,0.16
+H083,Market Paris Residence,Paris,245,6.5,11.3,boutique hotel,"airport_shuttle, breakfast, gym, pet_friendly, pool, spa, wifi, workspace",False,False,0.47,0.69,0.72,0.98,0.56,0.23,0.59,0.6,0.2
+H084,Crown Paris Suites,Paris,210,8.4,5.1,aparthotel,"airport_shuttle, breakfast, kitchen, pool, wifi, workspace",False,False,0.9,0.91,0.7,0.91,0.51,0.37,0.35,0.24,0.44
+H085,Urban Paris Suites,Paris,150,8.5,4.6,hotel,"airport_shuttle, breakfast, gym, kitchen, wifi, workspace",True,False,0.72,0.71,0.64,0.47,0.31,0.6,0.05,0.48,0.35
+H086,Garden Paris Collection,Paris,170,8.8,5.7,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, spa, wifi, workspace",True,False,0.98,0.65,0.91,0.53,0.57,0.52,0.14,0.26,0.17
+H087,Avenue Paris Rooms,Paris,130,9.7,1.7,hotel,"breakfast, gym, kitchen, pet_friendly, spa, wifi, workspace",True,False,0.76,0.67,1.0,0.94,0.53,0.67,0.0,0.53,0.83
+H088,Garden Paris Retreat,Paris,160,7.5,4.1,hotel,"airport_shuttle, breakfast, gym, parking, pet_friendly, pool, wifi",True,True,0.76,0.58,0.7,0.69,0.23,0.56,0.29,0.8,0.58
+H089,Central London Residence,London,325,8.6,0.5,resort,"airport_shuttle, breakfast, parking, pool, spa, wifi",True,False,0.62,0.83,0.02,0.84,1.0,0.0,0.0,0.62,0.62
+H090,Canal London House,London,175,9.1,3.1,aparthotel,"airport_shuttle, breakfast, kitchen, parking, pool, wifi, workspace",False,False,0.88,1.0,0.5,0.67,0.47,0.5,0.64,0.78,0.45
+H091,Central London House,London,150,8.5,3.6,apartment,"gym, kitchen, parking, wifi, workspace",True,False,0.54,0.88,0.87,0.55,0.31,0.6,0.16,0.35,0.37
+H092,Urban London Residence,London,215,8.1,7.6,aparthotel,"breakfast, gym, kitchen, parking, spa, wifi, workspace",True,False,0.5,0.76,0.71,1.0,0.64,0.35,0.0,0.66,0.39
+H093,Vista London Collection,London,275,8.0,3.9,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, spa, wifi",True,True,0.78,0.56,0.47,0.99,0.85,0.12,0.0,0.77,0.37
+H094,Crown London Retreat,London,190,7.4,10.9,hotel,"breakfast, gym, kitchen, parking, pet_friendly, spa, wifi",True,True,0.51,0.86,0.31,0.56,0.47,0.44,0.08,0.64,0.51
+H095,Urban London Retreat,London,205,8.1,5.0,hotel,"breakfast, gym, kitchen, pet_friendly, spa, wifi, workspace",True,False,0.65,0.9,0.93,0.98,0.61,0.38,0.51,0.42,0.61
+H096,Garden London Rooms,London,65,8.5,2.0,hostel,"airport_shuttle, gym, kitchen, pet_friendly, pool, wifi, workspace",True,False,0.75,0.87,0.54,1.0,0.01,1.0,0.34,0.64,0.28
+H097,Garden London Rooms,London,225,9.4,1.5,aparthotel,"breakfast, gym, kitchen, parking, pet_friendly, pool, wifi",True,True,0.64,0.86,0.63,0.66,0.69,0.31,0.0,0.55,0.54
+H098,Crown London Collection,London,185,9.3,2.4,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pool, wifi",True,False,0.57,0.47,0.63,0.7,0.53,0.46,0.22,0.53,0.7
+H099,Canal London Collection,London,90,8.4,4.9,guesthouse,"breakfast, gym, kitchen, pet_friendly, pool, wifi, workspace",False,False,0.89,0.87,0.58,0.74,0.08,0.83,0.47,0.58,0.57
+H100,Maison London Lodge,London,150,7.7,8.7,apartment,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, wifi, workspace",True,False,0.59,0.81,0.67,0.66,0.21,0.6,0.15,0.73,0.63
+H101,Crown London Inn,London,210,8.8,3.2,aparthotel,"breakfast, gym, kitchen, parking, pet_friendly, pool, wifi",False,False,0.8,1.0,0.51,0.73,0.56,0.37,0.52,0.48,0.48
+H102,Market London Place,London,220,8.4,1.6,aparthotel,"breakfast, kitchen, parking, pet_friendly, spa, wifi",True,True,0.84,0.28,0.55,0.52,0.7,0.33,0.2,0.29,0.7
+H103,Harbor London Rooms,London,115,8.0,2.0,hotel,"airport_shuttle, breakfast, gym, wifi",True,True,0.7,0.76,0.7,0.68,0.12,0.73,0.27,0.39,0.54
+H104,Urban London Place,London,230,7.7,2.5,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, pool, spa, wifi",True,True,0.58,1.0,0.2,1.0,0.65,0.29,0.19,0.4,0.49
+H105,Urban London Residence,London,180,8.0,6.2,boutique hotel,"breakfast, gym, kitchen, pool, spa, wifi",False,True,0.51,0.88,0.33,0.46,0.51,0.48,0.37,0.3,0.45
+H106,Market London Retreat,London,170,8.1,1.8,apartment,"gym, kitchen, parking, pool, wifi, workspace",True,False,0.94,0.62,0.74,0.6,0.33,0.52,0.19,0.44,0.51
+H107,Vista London Rooms,London,195,9.8,2.1,hotel,"breakfast, gym, wifi, workspace",True,True,0.71,0.7,0.42,0.74,0.63,0.42,0.4,0.68,0.63
+H108,Harbor London Collection,London,210,9.3,3.6,boutique hotel,"breakfast, gym, kitchen, parking, pool, spa, wifi",False,True,0.88,0.94,0.64,0.87,0.77,0.37,0.32,0.97,0.53
+H109,Market London Suites,London,125,7.8,4.7,apartment,"breakfast, kitchen, spa, wifi, workspace",False,True,1.0,0.81,0.72,0.96,0.29,0.69,0.4,0.54,0.44
+H110,Central London House,London,145,9.4,4.9,apartment,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, spa, wifi, workspace",True,True,0.77,0.81,0.72,0.69,0.55,0.62,0.28,0.5,0.77
+H111,Central London House,London,95,8.9,4.3,hostel,"gym, kitchen, parking, wifi, workspace",False,False,0.84,0.46,0.95,0.46,0.16,0.93,0.56,1.0,0.61
+H112,Urban London House,London,245,8.6,2.5,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pool, spa, wifi",True,False,0.77,0.58,0.18,0.85,0.81,0.23,0.19,0.35,0.61
+H113,Garden London Collection,London,185,8.4,0.6,apartment,"airport_shuttle, breakfast, gym, kitchen, pool, wifi, workspace",True,True,0.92,0.9,0.93,0.75,0.42,0.46,0.28,0.58,0.71
+H114,Vista London Residence,London,235,8.9,1.9,hotel,"airport_shuttle, breakfast, gym, parking, pool, spa, wifi, workspace",False,True,0.92,0.83,0.98,0.74,0.81,0.27,0.45,0.52,0.63
+H115,Crown London Inn,London,205,8.9,4.1,hotel,"breakfast, gym, parking, pool, spa, wifi",True,True,0.99,0.75,1.0,0.61,0.7,0.38,0.21,0.41,0.54
+H116,Central London Rooms,London,240,8.3,6.1,aparthotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, spa, wifi",True,False,0.76,0.67,0.73,0.5,0.76,0.25,0.03,0.63,0.72
+H117,Central London Collection,London,145,9.1,1.9,apartment,"breakfast, gym, kitchen, spa, wifi, workspace",True,False,0.97,0.93,1.0,0.4,0.51,0.62,0.06,0.44,0.43
+H118,Vista London Suites,London,180,8.0,2.9,apartment,"airport_shuttle, breakfast, gym, kitchen, parking, wifi, workspace",True,True,0.49,0.68,0.78,0.61,0.36,0.48,0.48,0.73,0.69
+H119,Canal London Inn,London,190,8.6,1.7,hotel,"breakfast, gym, pool, spa, wifi, workspace",True,True,0.85,0.85,1.0,0.66,0.61,0.44,0.11,0.65,0.7
+H120,Market London Lodge,London,210,8.1,5.9,apartment,"gym, kitchen, spa, wifi, workspace",True,False,0.49,0.7,0.65,0.67,0.63,0.37,0.09,0.43,0.64
+H121,Canal London Place,London,205,8.0,5.2,aparthotel,"airport_shuttle, breakfast, gym, kitchen, pool, wifi",False,False,0.68,1.0,0.42,0.41,0.45,0.38,0.54,0.69,0.46
+H122,Market London Collection,London,345,8.9,2.0,boutique hotel,"breakfast, gym, pet_friendly, pool, spa, wifi, workspace",True,True,1.0,0.84,0.32,0.76,1.0,0.0,0.18,0.51,0.73
+H123,Maison London Lodge,London,125,7.7,5.3,hotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, wifi, workspace",True,False,1.0,0.57,0.4,0.89,0.12,0.69,0.16,0.75,0.58
+H124,Canal London Residence,London,240,8.1,4.5,apartment,"airport_shuttle, breakfast, gym, kitchen, parking, pool, wifi, workspace",True,False,0.67,0.8,0.7,0.51,0.58,0.25,0.0,0.52,0.66
+H125,Central London Lodge,London,310,9.8,10.9,boutique hotel,"breakfast, gym, kitchen, pool, spa, wifi",True,True,0.74,0.94,0.83,1.0,1.0,0.0,0.18,0.16,0.73
+H126,Canal London House,London,360,9.1,8.6,resort,"airport_shuttle, breakfast, gym, pet_friendly, pool, spa, wifi",False,True,0.9,1.0,0.54,0.25,1.0,0.0,0.36,0.71,0.47
+H127,Garden London Stay,London,210,9.5,2.1,hotel,"airport_shuttle, breakfast, gym, kitchen, spa, wifi, workspace",True,True,1.0,0.99,0.6,0.64,0.79,0.37,0.23,1.0,0.88
+H128,Harbor London Suites,London,210,7.1,2.7,hotel,"breakfast, gym, wifi, workspace",True,False,0.78,0.41,0.81,0.68,0.36,0.37,0.14,0.73,0.29
+H129,Garden London Place,London,120,8.0,5.5,apartment,"gym, kitchen, pet_friendly, pool, spa, wifi, workspace",True,False,0.54,0.77,0.76,0.55,0.29,0.71,0.28,0.54,0.73
+H130,Market London House,London,90,7.2,2.1,hostel,"kitchen, spa, wifi",False,False,0.64,0.5,0.82,0.4,0.09,0.95,0.21,0.8,0.78
+H131,Maison London Rooms,London,115,9.8,2.2,aparthotel,"breakfast, gym, kitchen, pet_friendly, wifi",True,True,0.84,0.68,0.94,0.43,0.34,0.73,0.32,0.39,0.58
+H132,Vista London Stay,London,200,8.1,1.7,boutique hotel,"breakfast, gym, pet_friendly, spa, wifi",False,True,0.92,0.71,1.0,0.84,0.59,0.4,0.32,0.7,0.74
+H133,Urban Barcelona Collection,Barcelona,115,8.6,2.7,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, spa, wifi",True,False,0.63,0.54,0.43,0.62,0.35,0.73,0.37,0.72,0.56
+H134,Canal Barcelona Collection,Barcelona,115,8.5,2.6,guesthouse,"airport_shuttle, breakfast, pet_friendly, pool, spa, wifi",True,True,1.0,0.55,0.54,0.69,0.33,0.73,0.15,0.53,0.58
+H135,Central Barcelona Stay,Barcelona,130,9.8,8.2,apartment,"airport_shuttle, kitchen, parking, pool, wifi, workspace",True,False,0.81,0.42,0.61,0.85,0.39,0.67,0.25,0.62,0.75
+H136,Vista Barcelona Lodge,Barcelona,170,9.0,7.5,hotel,"breakfast, gym, parking, pet_friendly, wifi, workspace",True,True,0.79,0.43,0.8,0.89,0.44,0.52,0.25,0.27,0.53
+H137,Market Barcelona Collection,Barcelona,265,9.0,3.1,resort,"airport_shuttle, gym, pool, spa, wifi, workspace",True,False,0.89,0.76,0.77,0.88,0.93,0.15,0.05,0.27,0.74
+H138,Market Barcelona Retreat,Barcelona,100,7.5,4.9,guesthouse,"airport_shuttle, breakfast, parking, pet_friendly, pool, wifi, workspace",True,True,0.68,0.64,0.3,0.74,0.01,0.79,0.13,0.22,0.67
+H139,Garden Barcelona House,Barcelona,230,8.8,8.7,resort,"airport_shuttle, breakfast, parking, pet_friendly, pool, spa, wifi",True,True,0.97,0.77,0.49,0.69,0.78,0.29,0.05,0.38,0.84
+H140,Vista Barcelona House,Barcelona,195,8.2,1.7,boutique hotel,"airport_shuttle, breakfast, pet_friendly, pool, spa, wifi, workspace",False,True,1.0,0.82,0.86,0.62,0.58,0.42,0.26,0.77,0.64
+H141,Market Barcelona Residence,Barcelona,180,7.6,6.8,aparthotel,"breakfast, gym, kitchen, parking, pool, spa, wifi",False,True,0.41,1.0,0.46,0.57,0.46,0.48,0.17,0.52,0.57
+H142,Avenue Barcelona House,Barcelona,110,8.7,2.0,apartment,"breakfast, gym, kitchen, parking, pool, spa, wifi, workspace",True,True,0.86,0.66,0.79,0.71,0.34,0.75,0.33,0.79,0.5
+H143,Avenue Barcelona Rooms,Barcelona,135,8.2,5.5,apartment,"kitchen, pet_friendly, pool, spa, wifi, workspace",True,False,0.79,1.0,0.51,0.32,0.37,0.65,0.36,0.43,0.56
+H144,Harbor Barcelona Collection,Barcelona,100,8.4,4.3,guesthouse,"breakfast, kitchen, parking, pet_friendly, pool, wifi, workspace",True,True,0.78,0.73,0.86,0.93,0.12,0.79,0.11,0.67,0.49
+H145,Harbor Barcelona Place,Barcelona,95,8.2,9.1,aparthotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, spa, wifi",True,True,0.89,0.3,0.32,0.43,0.23,0.81,0.16,0.5,0.8
+H146,Harbor Barcelona Lodge,Barcelona,65,9.3,4.9,hostel,"airport_shuttle, kitchen, pet_friendly, wifi, workspace",True,False,0.88,0.64,0.8,0.15,0.1,1.0,0.21,0.55,0.52
+H147,Canal Barcelona Suites,Barcelona,130,9.5,3.4,hotel,"breakfast, gym, parking, pool, wifi",True,True,0.61,0.77,0.46,0.62,0.36,0.67,0.06,0.58,0.89
+H148,Market Barcelona Place,Barcelona,135,7.8,9.9,hotel,"breakfast, gym, kitchen, wifi, workspace",False,True,0.74,0.51,0.44,0.79,0.17,0.65,0.56,0.78,0.46
+H149,Vista Barcelona Place,Barcelona,125,8.1,5.8,hotel,"airport_shuttle, breakfast, gym, kitchen, pool, spa, wifi, workspace",True,True,0.47,0.75,0.98,0.56,0.32,0.69,0.11,0.3,0.87
+H150,Central Barcelona Retreat,Barcelona,135,8.2,5.8,apartment,"airport_shuttle, kitchen, pool, wifi, workspace",True,False,0.81,0.66,1.0,0.54,0.22,0.65,0.25,0.77,0.62
+H151,Maison Barcelona Lodge,Barcelona,185,8.3,3.6,boutique hotel,"breakfast, parking, pet_friendly, pool, spa, wifi",True,False,0.87,0.68,0.61,0.77,0.56,0.46,0.13,0.74,0.74
+H152,Canal Barcelona Suites,Barcelona,185,8.4,1.9,aparthotel,"airport_shuttle, breakfast, gym, kitchen, parking, wifi",True,True,0.82,0.57,0.29,0.85,0.42,0.46,0.28,0.73,0.29
+H153,Garden Barcelona Retreat,Barcelona,135,8.0,5.5,hotel,"airport_shuttle, breakfast, gym, pet_friendly, wifi",True,False,0.89,0.74,0.38,0.75,0.2,0.65,0.15,0.67,0.59
+H154,Avenue Barcelona Lodge,Barcelona,125,9.3,3.7,guesthouse,"airport_shuttle, breakfast, gym, pet_friendly, spa, wifi",True,True,0.84,0.84,0.85,0.73,0.47,0.69,0.06,0.86,0.57
+H155,Canal Barcelona Collection,Barcelona,100,9.0,2.8,hotel,"breakfast, gym, parking, pool, wifi, workspace",True,True,1.0,0.74,0.91,0.36,0.19,0.79,0.07,0.36,0.2
+H156,Vista Barcelona Suites,Barcelona,120,8.8,0.5,hotel,"breakfast, gym, kitchen, pool, wifi, workspace",False,False,0.92,0.96,0.83,0.65,0.24,0.71,0.34,0.41,0.62
+H157,Urban Barcelona Suites,Barcelona,105,9.4,2.2,hotel,"breakfast, gym, kitchen, parking, pool, wifi",True,True,0.81,0.78,0.59,0.91,0.26,0.77,0.18,0.36,0.65
+H158,Avenue Barcelona Suites,Barcelona,110,8.5,10.7,boutique hotel,"breakfast, kitchen, pet_friendly, spa, wifi, workspace",True,True,0.48,0.55,0.58,0.96,0.32,0.75,0.31,0.68,0.32
+H159,Garden Barcelona Lodge,Barcelona,75,9.6,2.0,hostel,"kitchen, parking, spa, wifi, workspace",False,False,0.85,0.53,1.0,0.93,0.32,1.0,0.4,0.52,0.53
+H160,Harbor Barcelona House,Barcelona,235,7.7,9.2,boutique hotel,"breakfast, gym, kitchen, spa, wifi",False,True,0.73,0.7,0.62,1.0,0.67,0.27,0.22,0.59,0.66
+H161,Canal Barcelona Lodge,Barcelona,170,8.6,3.6,hotel,"breakfast, gym, kitchen, pet_friendly, wifi, workspace",True,True,0.71,0.7,0.86,0.54,0.39,0.52,0.17,0.48,0.98
+H162,Market Barcelona Lodge,Barcelona,225,8.1,9.0,resort,"airport_shuttle, breakfast, gym, kitchen, parking, pet_friendly, pool, spa, wifi",False,True,0.56,0.62,1.0,0.77,0.68,0.31,0.37,0.84,0.73
+H163,Maison Barcelona Rooms,Barcelona,180,8.5,1.0,boutique hotel,"breakfast, kitchen, spa, wifi",True,True,0.86,0.88,0.39,0.8,0.57,0.48,0.32,0.64,0.22
+H164,Avenue Barcelona Lodge,Barcelona,90,7.9,8.8,guesthouse,"breakfast, gym, pet_friendly, pool, wifi, workspace",False,True,0.71,0.71,0.91,0.4,0.02,0.83,0.45,0.79,0.61
+H165,Avenue Barcelona Inn,Barcelona,135,8.4,3.3,hotel,"breakfast, gym, parking, pet_friendly, wifi",True,True,0.87,0.65,0.76,0.94,0.24,0.65,0.31,0.4,0.39
+H166,Canal Barcelona Inn,Barcelona,125,9.8,2.6,hotel,"airport_shuttle, breakfast, gym, kitchen, wifi",False,False,0.95,0.62,0.58,0.74,0.38,0.69,0.44,0.93,0.41
+H167,Central Barcelona Place,Barcelona,235,7.9,4.1,boutique hotel,"breakfast, gym, pool, spa, wifi",True,True,0.78,0.63,0.49,1.0,0.69,0.27,0.01,0.42,0.63
+H168,Market Barcelona Collection,Barcelona,215,8.1,7.6,boutique hotel,"breakfast, kitchen, parking, pet_friendly, pool, spa, wifi",False,True,0.83,1.0,0.49,0.84,0.64,0.35,0.5,0.6,0.36
+H169,Crown Barcelona Place,Barcelona,175,8.1,4.2,hotel,"breakfast, gym, pet_friendly, wifi, workspace",True,True,0.56,0.62,0.84,0.8,0.35,0.5,0.27,0.66,0.66
+H170,Garden Barcelona House,Barcelona,220,9.8,4.7,boutique hotel,"airport_shuttle, breakfast, pet_friendly, pool, spa, wifi, workspace",True,False,0.86,1.0,0.67,0.92,0.87,0.33,0.12,0.64,0.77
+H171,Central Barcelona House,Barcelona,210,7.4,10.1,boutique hotel,"breakfast, gym, kitchen, pool, spa, wifi",True,True,0.49,0.85,0.69,0.9,0.54,0.37,0.3,0.51,0.65
+H172,Market Barcelona Rooms,Barcelona,110,9.1,2.3,aparthotel,"airport_shuttle, breakfast, kitchen, pet_friendly, pool, spa, wifi, workspace",True,True,0.93,0.66,0.42,0.57,0.39,0.75,0.24,0.68,0.32
+H173,Market Barcelona Stay,Barcelona,45,9.4,2.1,hostel,"breakfast, kitchen, parking, pet_friendly, wifi",False,True,0.69,0.64,0.7,0.63,0.04,1.0,0.32,0.81,0.47
+H174,Canal Barcelona Place,Barcelona,135,8.5,4.7,apartment,"kitchen, pet_friendly, pool, wifi, workspace",True,False,0.89,0.65,0.92,0.76,0.26,0.65,0.0,0.78,0.95
+H175,Avenue Barcelona Retreat,Barcelona,85,7.5,8.4,apartment,"airport_shuttle, breakfast, kitchen, parking, pool, wifi, workspace",True,True,0.57,1.0,0.5,0.78,0.0,0.85,0.13,0.71,0.72
+H176,Market Barcelona Inn,Barcelona,160,8.0,6.3,hotel,"breakfast, gym, spa, wifi",True,True,0.5,0.72,0.62,0.86,0.44,0.56,0.19,0.37,0.75
+H177,Avenue Rome Lodge,Rome,190,9.6,4.5,hotel,"breakfast, gym, kitchen, pool, wifi",True,True,0.79,0.94,0.03,0.67,0.58,0.44,0.13,0.43,0.78
+H178,Harbor Rome House,Rome,125,9.2,3.1,boutique hotel,"breakfast, parking, pool, spa, wifi",True,True,0.78,0.99,0.35,1.0,0.45,0.69,0.0,0.78,0.5
+H179,Vista Rome Rooms,Rome,60,8.6,3.1,hostel,"kitchen, parking, spa, wifi",True,False,0.75,0.71,0.61,1.0,0.15,1.0,0.31,0.76,1.0
+H180,Market Rome Lodge,Rome,95,8.1,4.9,guesthouse,"breakfast, gym, kitchen, parking, pet_friendly, pool, wifi, workspace",False,True,0.93,1.0,0.48,0.61,0.07,0.81,0.41,0.7,0.69
+H181,Maison Rome Place,Rome,135,8.4,5.2,aparthotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, pool, wifi",True,True,0.73,0.96,0.36,0.37,0.24,0.65,0.13,0.73,0.85
+H182,Urban Rome Inn,Rome,220,8.2,1.1,resort,"airport_shuttle, gym, kitchen, pool, spa, wifi",False,False,0.76,0.32,0.46,0.62,0.67,0.33,0.26,0.62,0.59
+H183,Garden Rome Inn,Rome,165,8.2,4.1,aparthotel,"breakfast, gym, kitchen, pet_friendly, spa, wifi, workspace",False,True,0.77,0.56,0.93,0.63,0.48,0.54,0.26,0.53,0.62
+H184,Crown Rome Suites,Rome,200,7.6,10.6,boutique hotel,"airport_shuttle, breakfast, parking, pet_friendly, spa, wifi, workspace",False,True,0.7,0.67,0.54,0.75,0.53,0.4,0.14,0.51,0.66
+H185,Central Rome House,Rome,110,8.7,2.1,aparthotel,"breakfast, gym, kitchen, parking, pet_friendly, pool, wifi, workspace",True,True,0.49,0.46,0.83,0.64,0.19,0.75,0.05,0.64,0.56
+H186,Vista Rome Place,Rome,230,9.5,3.9,resort,"airport_shuttle, gym, kitchen, parking, pet_friendly, pool, spa, wifi, workspace",False,False,0.82,0.88,0.54,0.78,0.87,0.29,0.3,0.6,0.57
+H187,Urban Rome Collection,Rome,225,9.5,11.2,resort,"airport_shuttle, breakfast, gym, parking, pool, spa, wifi",True,True,0.87,1.0,0.41,0.63,0.85,0.31,0.04,0.53,0.76
+H188,Vista Rome Place,Rome,170,9.1,1.1,resort,"airport_shuttle, breakfast, parking, pet_friendly, pool, spa, wifi, workspace",True,True,0.68,0.85,0.29,0.68,0.6,0.52,0.34,0.6,0.5
+H189,Crown Rome House,Rome,170,7.7,6.6,hotel,"airport_shuttle, breakfast, gym, kitchen, wifi",False,True,0.53,0.62,0.63,0.91,0.29,0.52,0.41,0.8,0.75
+H190,Market Rome House,Rome,275,9.3,5.2,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pool, spa, wifi",True,True,0.89,0.8,0.67,0.85,1.0,0.12,0.17,0.68,0.51
+H191,Crown Rome Stay,Rome,120,8.9,2.8,hotel,"breakfast, gym, kitchen, pet_friendly, pool, spa, wifi",True,True,0.92,0.59,0.77,0.63,0.4,0.71,0.29,0.42,0.6
+H192,Avenue Rome Retreat,Rome,145,9.3,3.2,aparthotel,"airport_shuttle, breakfast, kitchen, pet_friendly, spa, wifi",True,True,0.6,0.87,0.45,0.65,0.54,0.62,0.25,0.71,0.44
+H193,Canal Rome Lodge,Rome,140,9.1,3.8,hotel,"airport_shuttle, breakfast, gym, spa, wifi",True,True,0.97,0.62,0.57,0.57,0.5,0.63,0.0,0.62,0.61
+H194,Crown Rome Residence,Rome,90,8.9,1.2,hostel,"breakfast, kitchen, pet_friendly, pool, wifi",True,True,0.74,0.75,0.49,0.96,0.14,0.95,0.43,0.67,0.47
+H195,Vista Rome Place,Rome,135,9.6,2.6,boutique hotel,"breakfast, gym, parking, pet_friendly, spa, wifi",True,True,1.0,0.54,0.71,0.76,0.54,0.65,0.08,0.47,0.25
+H196,Urban Rome Residence,Rome,160,9.8,7.4,aparthotel,"airport_shuttle, breakfast, kitchen, parking, pool, wifi, workspace",False,False,0.85,0.67,0.97,0.75,0.5,0.56,0.49,0.79,0.46
+H197,Maison Rome House,Rome,60,8.2,3.2,hostel,"airport_shuttle, kitchen, parking, spa, wifi, workspace",False,False,0.74,0.38,1.0,0.62,0.1,1.0,0.59,0.6,0.79
+H198,Market Rome Stay,Rome,245,8.4,6.1,boutique hotel,"airport_shuttle, breakfast, gym, parking, pool, spa, wifi",True,True,0.5,0.73,0.36,0.54,0.79,0.23,0.22,0.71,0.71
+H199,Central Rome Rooms,Rome,195,8.9,0.7,hotel,"breakfast, gym, parking, wifi, workspace",True,True,0.81,0.34,0.85,0.5,0.52,0.42,0.24,1.0,0.83
+H200,Central Rome Lodge,Rome,110,8.6,3.4,hotel,"airport_shuttle, breakfast, gym, kitchen, parking, pool, wifi",False,False,0.67,0.71,0.42,0.78,0.18,0.75,0.37,0.57,0.65
+H201,Harbor Rome House,Rome,75,9.0,2.9,hostel,"breakfast, kitchen, pool, wifi",True,True,0.92,0.92,0.51,0.82,0.1,1.0,0.3,0.73,0.51
+H202,Vista Rome Retreat,Rome,160,9.6,4.2,aparthotel,"airport_shuttle, breakfast, kitchen, pool, spa, wifi, workspace",True,True,0.77,0.77,0.4,0.54,0.63,0.56,0.0,0.7,1.0
+H203,Central Rome Collection,Rome,115,8.4,0.9,apartment,"airport_shuttle, kitchen, parking, spa, wifi, workspace",True,False,0.81,0.43,0.8,0.4,0.32,0.73,0.11,0.72,0.61
+H204,Central Rome Stay,Rome,155,9.0,3.4,apartment,"breakfast, gym, kitchen, wifi, workspace",True,True,1.0,0.49,0.62,0.77,0.39,0.58,0.15,0.21,0.63
+H205,Vista Rome House,Rome,175,8.5,1.7,apartment,"breakfast, gym, kitchen, parking, wifi, workspace",True,True,0.95,0.38,0.77,0.41,0.4,0.5,0.02,0.71,0.56
+H206,Vista Rome Residence,Rome,155,8.4,2.0,hotel,"breakfast, gym, kitchen, parking, pool, spa, wifi, workspace",True,False,0.78,1.0,0.65,0.69,0.47,0.58,0.2,0.86,0.52
+H207,Vista Rome Stay,Rome,130,8.6,7.6,apartment,"gym, kitchen, pool, wifi, workspace",True,False,0.56,0.67,1.0,0.6,0.25,0.67,0.09,0.87,0.6
+H208,Central Rome Residence,Rome,205,8.6,3.2,boutique hotel,"breakfast, parking, spa, wifi, workspace",True,True,1.0,0.72,0.56,1.0,0.67,0.38,0.06,0.31,0.54
+H209,Canal Rome Stay,Rome,220,9.8,0.7,resort,"airport_shuttle, gym, pet_friendly, pool, spa, wifi",True,False,0.68,0.51,0.66,1.0,0.87,0.33,0.23,0.7,0.63
+H210,Crown Rome Stay,Rome,50,8.4,2.5,hostel,"breakfast, gym, kitchen, pet_friendly, wifi",False,True,1.0,0.74,0.83,0.56,0.0,1.0,0.39,0.37,0.45
+H211,Market Rome Rooms,Rome,110,9.8,2.1,hotel,"breakfast, gym, pool, wifi",True,False,0.83,0.79,0.71,0.82,0.32,0.75,0.0,0.53,0.27
+H212,Crown Rome Suites,Rome,110,7.3,1.0,apartment,"airport_shuttle, kitchen, parking, pool, spa, wifi, workspace",True,False,0.71,0.8,0.59,0.76,0.17,0.75,0.24,0.65,0.48
+H213,Avenue Rome Stay,Rome,175,8.8,5.5,aparthotel,"airport_shuttle, breakfast, kitchen, pet_friendly, spa, wifi",False,False,0.83,0.92,0.59,0.67,0.59,0.5,0.6,0.6,0.54
+H214,Avenue Rome Suites,Rome,175,8.6,4.1,hotel,"airport_shuttle, breakfast, gym, parking, pool, wifi, workspace",False,True,0.73,0.74,0.4,0.54,0.41,0.5,0.54,0.48,0.42
+H215,Avenue Rome House,Rome,190,8.6,8.1,boutique hotel,"airport_shuttle, breakfast, gym, kitchen, spa, wifi",True,True,0.77,1.0,0.45,0.88,0.61,0.44,0.22,0.54,0.73
+H216,Garden Rome Collection,Rome,135,8.0,4.4,hotel,"breakfast, gym, parking, pet_friendly, wifi",True,False,0.79,0.34,0.52,0.55,0.2,0.65,0.26,0.46,0.73
+H217,Maison Rome Place,Rome,210,9.0,2.2,boutique hotel,"breakfast, parking, spa, wifi, workspace",False,True,0.73,0.78,0.79,0.95,0.73,0.37,0.5,0.9,0.64
+H218,Garden Rome Retreat,Rome,145,8.0,8.8,aparthotel,"airport_shuttle, breakfast, gym, kitchen, pet_friendly, pool, wifi, workspace",True,True,0.77,0.83,0.84,0.4,0.23,0.62,0.11,0.69,0.65
+H219,Avenue Rome Lodge,Rome,205,8.0,4.0,boutique hotel,"breakfast, kitchen, parking, spa, wifi",True,False,0.73,0.65,0.39,0.85,0.6,0.38,0.19,0.75,0.57
+H220,Maison Rome Lodge,Rome,155,8.3,2.4,hotel,"airport_shuttle, breakfast, gym, parking, pool, spa, wifi",False,True,0.7,0.77,0.66,0.55,0.45,0.58,0.39,0.58,0.18
