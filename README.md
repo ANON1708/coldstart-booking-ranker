@@ -170,3 +170,15 @@ Future production versions would:
 - train labels from impressions, clicks, bookings, cancellations, reviews, support contacts, and repeat behavior
 - add online A/B testing, CUPED variance reduction, and triggered-user experiment analysis
 - monitor trust, cancellation-adjusted conversion, guest satisfaction, supply diversity, and long-term customer value
+
+
+## Screenshots
+
+<img width="1198" height="1466" alt="image" src="https://github.com/user-attachments/assets/d27a3eb8-ce6d-40ec-a6d4-16fb503c8a1d" />
+<img width="1198" height="1466" alt="image" src="https://github.com/user-attachments/assets/2079dc8a-77d1-4b30-bdad-926c8de14700" />
+<img width="1198" height="1466" alt="image" src="https://github.com/user-attachments/assets/e0cd9e43-6b23-49e2-bd8f-af3c88b0b3b2" />
+<img width="1178" height="1600" alt="image" src="https://github.com/user-attachments/assets/add0747f-b4de-48ae-9a57-64a0db158d49" />
+
+
+
+
