@@ -2,7 +2,7 @@
 
 StayRanker is a Streamlit proof of concept for cold-start hotel ranking inspired by modern travel booking products. It recommends stays for first-time users who have no booking, click, wishlist, or profile history.
 
-The app uses synthetic hotel data only. It does not use Booking.com branding, logos, assets, or real marketplace data.
+The app uses synthetic hotel data only. It does not use any specific branding, logos, assets, or real marketplace data.
 
 ## Architecture
 
